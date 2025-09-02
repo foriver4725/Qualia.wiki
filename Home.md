@@ -1,1 +1,1 @@
-Welcome to the Qualia wiki!
+- [環境構築の手順](https://github.com/foriver4725/Qualia/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E6%89%8B%E9%A0%86)
