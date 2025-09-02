@@ -1,1 +1,2 @@
 - [環境構築の手順](https://github.com/foriver4725/Qualia/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E6%89%8B%E9%A0%86)
+- [使用ライブラリ](https://github.com/foriver4725/Qualia/wiki/%E4%BD%BF%E7%94%A8%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA)
